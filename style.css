@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.padding-section{
+    border: red solid;
+    padding: 120px 24px;
+    background: #ff000014;
+}
+.container{
+    margin: auto;
+    max-width: 1080px;
+    border: green solid;
+}
+h2{
+        place-self: anchor-center;
+}
+article{
+    background-color: blue;
+    width: 320px;
+    height: 320px;
+    border:  rgb(2, 2, 94) solid;
+}
+.card-wrapper{
+    display: flex;
+    gap: 12px;
+    margin-top: 32px;
+    padding: 12px;
+    border: yellow solid ;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.bg-violet{
+    background-color: rgb(150, 119, 179);
+}
